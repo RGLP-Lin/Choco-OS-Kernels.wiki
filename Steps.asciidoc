@@ -1,3 +1,1 @@
-First there is a imposter called the 0.1 kernel, its *UNBOOT-ABLE* use 0.1.1 it has the working kernel and its boot-able in Qemu. (what i test Choco OS with) (I forgot to say don't use the beta kernel.c file its boot-able just gonna explode your PC if you don't have a VM)
-
-Then get the new archive file (newest .zip, .tar.gz, .tar Etc.) or of _your choice_ then unzip the archive file and get a USB and **flash dat bih!** (use _balenaEtcher_ for Choco OS because i don't provide **hybrid .img files**)
+first get the new archive file (newest .zip, .tar.gz, .tar Etc.) or of _your choice_ then unzip the archive file and get a USB and **flash dat bih!** (use _balenaEtcher_ for Choco OS because i don't provide **hybrid .img files**)
