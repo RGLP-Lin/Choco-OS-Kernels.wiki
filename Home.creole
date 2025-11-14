@@ -1,0 +1,3 @@
+Welcome to the **Choco OS kernels/Choco OS Installation** wiki!
+
+In this wiki I will explain how to install Chocolate OS from the newest update to the kernel/shell/GUI. (aka X.X.X EXCEPT FOR 0.X.X)
